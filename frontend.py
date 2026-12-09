@@ -162,7 +162,7 @@ API_URL = "https://aurafit-weight-prediction-fastapi.onrender.com"
 
 def check_api():
     try:
-        res = requests.get(f"{API_URL}/", timeout=1.5)
+        res = requests.get(f"{API_URL}/", timeout=10)
         return res.status_code == 200
     except Exception:
         return False
